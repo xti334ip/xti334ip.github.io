@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑鹰影院_私人影院加盟_情侣主题观影空间</title>
+<meta name="description" content="黑鹰影院是专注私人影院的连锁品牌，提供情侣主题包间、家庭观影空间与加盟支持，覆盖全国百余城市，打造沉浸式观影体验。">
+<meta name="keywords" content="黑鹰影院,私人影院,情侣影院,私人影院加盟,主题观影">
+<link rel="canonical" href="https://www.heiying-cinema.example/">
+<meta property="og:title" content="黑鹰影院_私人影院加盟_情侣主题观影空间">
+<meta property="og:description" content="黑鹰影院是专注私人影院的连锁品牌，提供情侣主题包间、家庭观影空间与加盟支持。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6b6b;
+  --brand-dark:#0a4f4f;
+  --brand-light:#e3f3f2;
+  --gold:#c98b2e;
+  --gold-light:#f7ead2;
+  --ink:#16211f;
+  --ink-soft:#3d4f4c;
+  --muted:#6b7d79;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --line:#dfe9e7;
+  --shadow:0 8px 26px rgba(15,60,60,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.32;margin:0 0 .6em;font-weight:700}
+h2{font-size:clamp(1.35rem,3.2vw,1.9rem)}
+h3{font-size:clamp(1.08rem,2.2vw,1.26rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip-link:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:.7em 0}
+.logo{display:flex;align-items:center;gap:.55em;font-size:1.16rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark)}
+.logo .mark{
+  width:2.1em;height:2.1em;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--brand),#12857f);
+  display:grid;place-items:center;color:#fff;font-size:.85em;letter-spacing:0;
+  box-shadow:0 4px 12px rgba(15,107,107,.3);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45em .7em;font-size:1.05rem;cursor:pointer;color:var(--brand-dark);
+}
+.nav-toggle:focus-visible,button:focus-visible,input:focus-visible,a:focus-visible{
+  outline:3px solid rgba(201,139,46,.65);outline-offset:2px;
+}
+.main-nav ul{display:flex;gap:.35em;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45em .85em;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 480px at 78% 18%,rgba(201,139,46,.28),transparent 60%),
+    linear-gradient(150deg,#0a3d3d 0%,#0f6b6b 52%,#124e4a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4em;align-items:center;padding:3.4em 0 3.8em}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.65rem);letter-spacing:.02em}
+.hero h1 span{color:var(--gold-light)}
+.hero .lead{font-size:clamp(1rem,2vw,1.1rem);color:#d6ecea;max-width:34em}
+.hero-cta{display:flex;gap:.8em;flex-wrap:wrap;margin-top:1.4em}
+.btn{
+  display:inline-flex;align-items:center;gap:.45em;border-radius:999px;padding:.7em 1.5em;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--gold);color:#20160a;box-shadow:0 6px 18px rgba(201,139,46,.38)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,139,46,.5);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6em;margin-top:2em;flex-wrap:wrap}
+.hero-stats div{min-width:5.6em}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--gold-light);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#b8d7d5}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.1em;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card p{font-size:.84rem;color:#cfe6e4;margin:.8em .2em 0}
+
+/* sections */
+section{padding:3.2em 0}
+.section-head{max-width:44em;margin-bottom:1.9em}
+.section-head h2{color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--gold);
+  font-weight:700;text-transform:uppercase;margin-bottom:.4em;
+}
+#about{background:var(--card);border-block:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4em;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-list{list-style:none;margin:0;padding:0;display:grid;gap:.75em}
+.about-list li{position:relative;padding-left:1.7em;color:var(--ink-soft)}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.58em;width:.62em;height:.62em;border-radius:50%;
+  background:var(--gold);
+}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8em;align-items:center;justify-content:space-between;margin-bottom:1.6em}
+.tags{display:flex;flex-wrap:wrap;gap:.5em}
+.tag-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42em 1.05em;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{display:flex;align-items:center;gap:.5em;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35em .5em .35em 1em}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);width:11em;outline:none}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand-light);color:var(--brand-dark);
+  font-weight:700;padding:.35em 1em;cursor:pointer;font-size:.86rem;transition:background .18s,color .18s;
+}
+.search-box button:hover{background:var(--brand);color:#fff}
+
+/* cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.5em}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfded9}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7em;left:.7em;background:rgba(10,60,60,.82);color:#fff;
+  font-size:.74rem;padding:.25em .7em;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05em 1.15em 1.2em;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.35em;color:var(--ink)}
+.card-body .price{color:var(--gold);font-weight:800;font-size:.95rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;align-items:center;gap:.6em;margin-top:.9em;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  border-radius:999px;padding:.32em .82em;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32em;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act[data-on="true"]{background:var(--gold-light);border-color:var(--gold);color:#7a5314;font-weight:700}
+.act .dot{width:.55em;height:.55em;border-radius:50%;background:currentColor;opacity:.55}
+
+/* highlight band */
+.band{
+  background:linear-gradient(120deg,#0a3f3f,#12615e);
+  color:#e7f4f2;border-radius:22px;padding:2.2em 2.2em;display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.6em;
+}
+.band h3{color:var(--gold-light);margin-bottom:.35em;font-size:1.05rem}
+.band p{font-size:.9rem;color:#c6e0dd;margin:0}
+.band strong{display:block;font-size:1.7rem;color:#fff;line-height:1.2;margin-bottom:.15em}
+
+/* news list */
+.news-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2em}
+.news-item{display:flex;gap:1.1em;padding:1.1em 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:0}
+.news-item time{font-size:.8rem;color:var(--gold);white-space:nowrap;padding-top:.3em;font-weight:700}
+.news-item h3{font-size:1rem;margin-bottom:.25em}
+.news-item p{font-size:.89rem;color:var(--muted);margin:0}
+.aside-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3em 1.4em}
+.aside-card h3{font-size:1.05rem;color:var(--brand-dark)}
+.aside-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.7em}
+.aside-card li{font-size:.89rem;color:var(--ink-soft);border-left:3px solid var(--brand-light);padding-left:.8em}
+
+/* faq */
+#faq{background:var(--card);border-block:1px solid var(--line)}
+.faq-list{display:grid;gap:.85em;max-width:52em}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1em 1.2em;
+  font:inherit;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1em;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .ico{
+  flex:none;width:1.5em;height:1.5em;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.85em;transition:transform .25s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--gold-light);color:#7a5314}
+.faq-a{display:none;padding:0 1.2em 1.15em;font-size:.91rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+.site-footer{background:#0b3434;color:#b9d4d2;padding:2.8em 0 1.4em;margin-top:1em}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2em}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:#cfe6e4}
+.site-footer a:hover{color:var(--gold-light)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45em;font-size:.89rem}
+.footer-note{border-top:1px solid rgba(255,255,255,.14);margin-top:2em;padding-top:1.1em;font-size:.8rem;color:#8fb0ae;display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap}
+.footer-note p{margin:0}
+
+/* toast & modal & to-top */
+.toast{
+  position:fixed;left:50%;bottom:2.2em;transform:translate(-50%,20px);
+  background:#123f3f;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(8,32,32,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:130;padding:1.2em;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:var(--card);border-radius:18px;max-width:30em;width:100%;
+  padding:1.6em 1.7em;box-shadow:0 20px 50px rgba(0,0,0,.32);
+}
+.modal-panel h3{color:var(--brand-dark)}
+.modal-panel p{font-size:.9rem;color:var(--ink-soft)}
+.modal-close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand-dark);
+  width:2em;height:2em;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+.to-top{
+  position:fixed;right:1.1em;bottom:1.2em;width:2.8em;height:2.8em;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,107,107,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8em;padding:2.6em 0 3em}
+  .about-grid{grid-template-columns:1fr;gap:1.6em}
+  .news-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6em 4%;
+    box-shadow:0 12px 26px rgba(15,60,60,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15em}
+  .main-nav a{padding:.6em .8em;border-radius:10px}
+  section{padding:2.4em 0}
+  .band{padding:1.7em 1.4em;border-radius:16px}
+  .search-box{width:100%}
+  .search-box input{flex:1;width:auto}
+  .toolbar{align-items:stretch}
+  .footer-grid{grid-template-columns:1fr;gap:1.6em}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑鹰影院首页">
+      <span class="mark" aria-hidden="true">鹰</span>黑鹰影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌介绍</a></li>
+        <li><a href="#rooms">主题影厅</a></li>
+        <li><a href="#service">观影服务</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">门店咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">Private Cinema Brand</p>
+        <h1>黑鹰影院：把每一场电影，放进属于你们的光影空间</h1>
+        <p class="lead">黑鹰影院深耕私人影院连锁运营，以独立包间、沉浸声效与个性化选片为核心，为情侣约会、家庭聚会、小型派对提供不受打扰的观影体验，同时面向全国开放合作门店与品牌加盟。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#rooms">浏览主题影厅</a>
+          <a class="btn btn-ghost" href="#contact">预约门店体验</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>覆盖城市</span></div>
+          <div><strong>460+</strong><span>在营影厅</span></div>
+          <div><strong>4K</strong><span>激光放映标准</span></div>
+          <div><strong>7×24</strong><span>在线选座预约</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="黑鹰影院私人影厅内景，环绕声效设备与舒适沙发座椅陈列">
+        <p>独立包间、专属遥控、点播片库——黑鹰影院把影院的仪式感交还给正在观影的每一个人。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About Heiying</p>
+        <h2>黑鹰影院是谁：一家以体验为先的私人影院连锁品牌</h2>
+        <p>从选片自由到音画标准，从空间私密到服务细节，黑鹰影院把一门关于“看电影”的小生意，做成了可复制的连锁体系。</p>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="黑鹰影院放映厅内的银幕与观众席，暖色灯光营造沉浸氛围">
+        <div>
+          <h3>以私密体验为起点的观影空间</h3>
+          <p>黑鹰影院起步于城市商圈与社区商业体，主张“一厅一世界”。每个包间都独立配备投影或激光放映设备、5.1 至 7.1.4 环绕声系统与可调光环境照明，观众可以自主掌控节奏、暂停与回看，也可以整场连续沉浸在剧情里。品牌坚持把片库选择权交给观影者，主片库覆盖院线新片、经典老片、动画合家欢、纪录片与体育赛事直播等多个类别。</p>
+          <p>与大型影城相比，黑鹰影院的优势在于“小、静、暖”。单厅可容纳 2 至 8 人，适合情侣约会、朋友小聚、亲子陪伴与商务接待。门店工作人员提前准备好饮品与简餐，观影全程不打扰，让空间真正服务于内容本身。</p>
+          <ul class="about-list">
+            <li>独立包间与隔音结构设计，观影互不干扰</li>
+            <li>激光放映与 4K 画面标准，声场定期校准</li>
+            <li>点播片库持续更新，支持自主选片与预约热门影片</li>
+            <li>情侣、亲子、朋友、商务四类主题场景定制</li>
+            <li>连锁统一服务流程，标准化培训与巡店督导</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Theme Rooms</p>
+        <h2>主题影厅与包间：按场景挑选你的私人影院</h2>
+        <p>点击标签筛选不同类型的影厅，或直接输入关键词搜索，例如“情侣”“亲子”“派对”。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="影厅类型筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true" type="button">全部影厅</button>
+          <button class="tag-btn" data-tag="couple" aria-pressed="false" type="button">情侣私享</button>
+          <button class="tag-btn" data-tag="family" aria-pressed="false" type="button">亲子家庭</button>
+          <button class="tag-btn" data-tag="party" aria-pressed="false" type="button">朋友派对</button>
+          <button class="tag-btn" data-tag="biz" aria-pressed="false" type="button">商务接待</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="skip-link">搜索影厅</label>
+          <input id="searchInput" type="search" placeholder="搜索影厅关键词…" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p id="filterTip" class="section-head p" style="margin:-0.9em 0 1.2em;color:var(--muted);font-size:.88rem;" aria-live="polite"></p>
+
+      <div class="card-grid" id="roomGrid">
+        <article class="card" data-tag="couple" data-keywords="情侣 私人影院 星空 双人 沙发">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="黑鹰影院情侣私享影厅，双人沙发与星光顶灯营造浪漫观影环境">
+            <span class="badge">2 人</span>
+          </div>
+          <div class="card-body">
+            <h3>星幕情侣厅</h3>
+            <p class="price">￥168 起 / 场</p>
+            <p>顶棚星光灯配合可调节暖光，双人芝华仕沙发可放平。适合纪念日、约会与告白场景，片库支持自主点播爱情与文艺片。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="286"><span class="dot"></span>点赞 <b>286</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="family" data-keywords="亲子 家庭 儿童 动漫 动画">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70" alt="黑鹰影院亲子家庭影厅，儿童安全软包座椅与大屏放映画面">
+            <span class="badge">4–6 人</span>
+          </div>
+          <div class="card-body">
+            <h3>童趣亲子厅</h3>
+            <p class="price">￥198 起 / 场</p>
+            <p>低龄友好软包座椅、防磕碰圆角设计，配套动画片单与儿童饮品。家长可陪同观影，音量与亮度针对儿童做了柔和设定。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="174"><span class="dot"></span>点赞 <b>174</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="party" data-keywords="朋友 派对 聚会 多人 大屏">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="黑鹰影院朋友派对影厅，多人环形座位与巨幕正在播放影片">
+            <span class="badge">6–8 人</span>
+          </div>
+          <div class="card-body">
+            <h3>鹰巢派对厅</h3>
+            <p class="price">￥328 起 / 场</p>
+            <p>环绕式阶梯座位与大尺寸巨幕，支持体育赛事、演唱会录像与主机游戏投屏，适合生日聚会与好友观影局。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="402"><span class="dot"></span>点赞 <b>402</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="biz" data-keywords="商务 接待 会议 静音 独立">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1590247813693-5541d1c609fd?auto=format&fit=crop&w=700&q=70" alt="黑鹰影院商务接待影厅，深色皮质座椅与简洁会议式布局">
+            <span class="badge">4 人</span>
+          </div>
+          <div class="card-body">
+            <h3>静界商务厅</h3>
+            <p class="price">￥268 起 / 场</p>
+            <p>高隔音独立包间，皮质座椅与可升降边几，支持投屏演示与茶歇服务，适合客户接待、项目复盘与团队放松。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="96"><span class="dot"></span>点赞 <b>96</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="couple" data-keywords="情侣 复刻 复古 港风 双人 私人影院">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="黑鹰影院复古港风情侣包间，霓虹灯牌与双人卡座">
+            <span class="badge">2–3 人</span>
+          </div>
+          <div class="card-body">
+            <h3>港风复刻厅</h3>
+            <p class="price">￥188 起 / 场</p>
+            <p>霓虹灯牌、胶片海报与卡座设计还原老影院氛围，片单侧重华语经典与新派文艺片，是拍摄与观影合一的打卡空间。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="318"><span class="dot"></span>点赞 <b>318</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="family" data-keywords="家庭 亲子 观影 沙发 多人">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="黑鹰影院家庭观影厅，宽大布艺沙发与小桌摆放零食饮品">
+            <span class="badge">3–5 人</span>
+          </div>
+          <div class="card-body">
+            <h3>云端家庭厅</h3>
+            <p class="price">￥218 起 / 场</p>
+            <p>宽幅布艺沙发与可移动小桌，配无线耳机与独立空调控制。适合一家三代同看经典影片或周末家庭影音时光。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="211"><span class="dot"></span>点赞 <b>211</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Service Standard</p>
+        <h2>观影服务与运营标准：黑鹰影院的四重保障</h2>
+        <p>从设备维护到服务流程，黑鹰影院以标准化体系保证每一场观影的稳定体验，也让合作门店更容易上手经营。</p>
+      </div>
+      <div class="band">
+        <div>
+          <h3>一、音画标准</h3>
+          <strong>4K / 7.1.4</strong>
+          <p>主力门店采用 4K 激光放映与多声道环绕声，每季度统一校准画面亮度与声场相位，减少跑焦与音画不同步。</p>
+        </div>
+        <div>
+          <h3>二、片库与版权</h3>
+          <strong>多类片源</strong>
+          <p>院线新片、经典修复、动画合家欢、纪录片与赛事直播分层配置，影片按周更新，支持观众预约点播。</p>
+        </div>
+        <div>
+          <h3>三、空间与卫生</h3>
+          <strong>一厅一消</strong>
+          <p>每场观影后更换沙发套与毛毯，座椅与遥控器酒精擦拭，新风系统持续换气，提供一次性杯具与独立包装零食。</p>
+        </div>
+        <div>
+          <h3>四、服务流程</h3>
+          <strong>无打扰</strong>
+          <p>线上选座、到店扫码开门、中途需求轻按服务铃，观影过程中工作人员不主动进入包间，把时间完整留给观众。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="franchise">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Franchise</p>
+        <h2>私人影院加盟：黑鹰影院开放的合作模式</h2>
+        <p>面向不同城市层级与商圈条件，黑鹰影院提供轻投入、可复制的门店方案，并输出完整的选址、装修、片源与运营支持。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>三种合作规模，匹配不同商圈</h3>
+          <p><strong>社区体验店</strong>：面积 120–200 平方米，规划 4–6 个包间，主打周边居民与亲子客群，投入相对轻，回本周期可控。适合新兴居住区与县域商业体。</p>
+          <p><strong>商圈标准店</strong>：面积 250–400 平方米，规划 8–12 个包间，配置情侣、亲子与派对三类主力厅型，配合商场客流做夜间与周末档期经营。</p>
+          <p><strong>城市旗舰店</strong>：面积 500 平方米以上，含主题展厅与轻食吧台，承担品牌展示与片区培训职能，可作为区域合作伙伴的形象门店。</p>
+          <p>合作方确定门店后，黑鹰影院总部提供选址评估、平面设计、设备清单、施工监理、片源授权、员工培训与开业营销的全流程支持。门店开业后进入统一巡店机制，由区域督导按月核查音画质量、卫生记录与服务执行情况。</p>
+          <p>品牌同时建立会员互通体系，全国门店通用储值卡与观影次卡，帮助门店提升复购率；线上预约系统接入统一流量入口，减少合作方在系统搭建上的重复投入。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1513704519535-f9d6a3d0b6f5?auto=format&fit=crop&w=900&q=70" alt="黑鹰影院私人影院加盟门店外立面与门口灯箱标识">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Brand News</p>
+        <h2>品牌动态与行业观察</h2>
+        <p>记录黑鹰影院在门店拓展、设备升级与服务创新上的进展，也分享私人影院行业的观察与判断。</p>
+      </div>
+      <div class="news-grid">
+        <div>
+          <article class="news-item">
+            <time datetime="2026-11-18">2026-11-18</time>
+            <div>
+              <h3>黑鹰影院完成新一代激光放映设备分批升级</h3>
+              <p>本季度起，黑鹰影院在一线与新一线城市门店率先完成激光光源更换，画面亮度与色域表现同步提升，同时降低了设备维护频次。剩余城市门店将在明年一季度内完成统一升级。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-27">2026-10-27</time>
+            <div>
+              <h3>亲子影厅“柔和放映模式”在百余门店同步上线</h3>
+              <p>针对低龄观众，黑鹰影院在亲子厅上线柔和放映模式，自动降低高频音量与画面峰值亮度，并配发儿童隔热杯与毛毯。试运行期间，家庭客群的单场时长与复购意愿均有明显改善。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-09-15">2026-09-15</time>
+            <div>
+              <h3>品牌会员体系互通，跨城观影更便利</h3>
+              <p>黑鹰影院全国门店会员账户完成互通，储值卡、观影次卡与积分在市域与跨城门店均可使用。国庆档期间，异地门店核销占比提升，验证了连锁会员体系的连带价值。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-08-06">2026-08-06</time>
+            <div>
+              <h3>合作门店培训营第十二期结业</h3>
+              <p>本期培训覆盖放映维护、片源管理、服务话术与应急处理四类课程，来自二十余个城市的门店店长参加结业考核。黑鹰影院将持续把培训标准化，作为加盟支持的核心内容。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="aside-card">
+          <h3>观影小贴士</h3>
+          <ul>
+            <li>预约晚间热门档期建议提前 1–2 天，周末场次更易满座。</li>
+            <li>部分影片片长较长，可在备注中申请中场暂停，包间不受影响。</li>
+            <li>亲子厅建议选择日间时段，孩子精力更集中，散场后也不影响休息。</li>
+            <li>生日与纪念日场景可提前说明，门店会准备桌面布置与播放欢迎语。</li>
+            <li>商务接待建议选择静界商务厅，隔音与光线更适合沟通与演示。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于黑鹰影院的常见问题</h2>
+        <p>观影预约、包间规则与加盟合作的常见疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑鹰影院的包间可以自己选择影片吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。包间配备自主点播系统，观众可在当季片库中自由选片、暂停、回看与调节音量。若想观看片库尚未上线的影片，可在预约时备注，门店会提前核查可提供的片源方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一场观影的时长怎么计算？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规场次按影片时长加 15 分钟准备时间计算，多数包间单场在 2 小时左右。如需连看两场或举办派对，可预订长时段，门店会根据场次安排重新布置座椅与饮品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">带孩子观影需要注意什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议选择亲子家庭厅，包间内采用软包座椅与圆角处理，可开启柔和放映模式。门店提供儿童隔热杯与毛毯，如需临时休息或离场，可轻按服务铃由工作人员协助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">加盟黑鹰影院需要满足哪些条件？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>合作方需具备合法经营主体资格，拥有符合消防与商业合规要求的经营场地，并认同品牌的服务标准与巡店制度。总部会在签约前完成商圈客流评估与投入测算，给出可行的包间数量建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">门店如何保证卫生与隔音？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每场结束后更换沙发套与毛毯，对座椅、遥控器与桌面进行消毒；包间采用独立隔音墙体与门封结构，配合新风系统持续换气，尽量降低相邻影厅之间的声音干扰。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黑鹰影院</h3>
+        <p style="font-size:.9rem;color:#a9c8c6;">黑鹰影院是专注私人影院连锁运营的品牌，提供情侣主题包间、亲子观影空间与加盟合作支持。门店覆盖全国百余城市，以稳定的音画标准与无打扰服务，为每一次观影留出完整的私密时间。</p>
+      </div>
+      <div>
+        <h3>门店服务</h3>
+        <ul>
+          <li><a href="#rooms">主题影厅一览</a></li>
+          <li><a href="#service">观影服务标准</a></li>
+          <li><a href="#faq">观影常见问题</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作与加盟</h3>
+        <ul>
+          <li><a href="#franchise">加盟合作模式</a></li>
+          <li><a href="#news">品牌最新动态</a></li>
+          <li><a href="#" id="openModal">预约体验门店</a></li>
+          <li><a href="#" id="copyLinkFoot">复制分享链接</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-800-1128（7×24 预约）</li>
+          <li>加盟咨询：franchise@heiying-cinema.example</li>
+          <li>办公地址：上海市闵行区光影路 88 号黑鹰影院总部</li>
+          <li>营业时间：每日 10:00–24:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <p>© 2026 黑鹰影院 保留所有权利　|　页面内容仅用于品牌展示与信息说明</p>
+      <p>私人影院 · 情侣影院 · 主题观影空间</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约黑鹰影院门店体验</h3>
+    <p>请在本页完成门店选择后，通过服务热线 400-800-1128 或门店前台预约。若您计划举办生日、纪念日等主题活动，可提前说明场次与包间偏好，我们会为您预留并做好桌面布置。</p>
+    <p style="color:var(--muted);font-size:.85rem;">加盟合作请将城市、商圈与场地面积信息发送至 franchise@heiying-cinema.example，总部将在两个工作日内回复评估建议。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "黑鹰影院",
+  "alternateName": "Heiying Cinema",
+  "url": "https://www.heiying-cinema.example/",
+  "description": "黑鹰影院是专注私人影院的连锁品牌，提供情侣主题包间、家庭观影空间与加盟支持。",
+  "telephone": "400-800-1128",
+  "email": "franchise@heiying-cinema.example",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "光影路 88 号",
+    "addressLocality": "上海市",
+    "addressRegion": "闵行区",
+    "addressCountry": "CN"
+  },
+  "areaServed": "CN",
+  "sameAs": ["https://www.heiying-cinema.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑鹰影院",
+  "url": "https://www.heiying-cinema.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.heiying-cinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '☰';
+        }
+      });
+    });
+  }
+
+  /* toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 收藏 / 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var on = btn.dataset.on === 'true';
+      if(on){
+        btn.dataset.on = 'false';
+        btn.querySelector('b').textContent = base;
+        btn.style.background = '';
+      } else {
+        btn.dataset.on = 'true';
+        btn.querySelector('b').textContent = base + 1;
+        btn.style.background = 'var(--brand-light)';
+        btn.style.borderColor = 'var(--brand)';
+        btn.style.color = 'var(--brand-dark)';
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.on === 'true';
+      btn.dataset.on = on ? 'false' : 'true';
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏该影厅' : '已收藏，稍后可在收藏夹查看');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roomGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterTip = document.getElementById('filterTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var text = (card.dataset.keywords + ' ' + card.dataset.tag + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var label = currentTag === 'all' ? '全部影厅' : tagBar.querySelector('[data-tag="'+currentTag+'"]').textContent;
+    filterTip.textContent = '当前筛选：' + label + (kw ? ' · 关键词“' + kw + '”' : '') + '，共显示 ' + shown + ' 个影厅。';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag-btn').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()) showToast('已按关键词筛选影厅');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享给朋友');
+      }, function(){
+        showToast('复制失败，请手动从地址栏复制');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制，欢迎分享给朋友'); }
+      catch(err){ showToast('复制失败，请手动从地址栏复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  var footCopy = document.getElementById('copyLinkFoot');
+  if(footCopy){ footCopy.addEventListener('click', function(e){ e.preventDefault(); copyLink(); }); }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  function openModal(e){
+    if(e) e.preventDefault();
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  var openBtn = document.getElementById('openModal');
+  if(openBtn) openBtn.addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', href === '#' + current);
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
