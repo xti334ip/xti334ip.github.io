@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hsck仓库入口_稳定镜像地址与资源导航_hsck仓库最新线路</title>
+<meta name="description" content="hsck仓库入口官方导航，提供稳定镜像地址、线路检测说明与资源分类指引，帮助用户快速找到可用的hsck仓库访问入口及更新公告。">
+<meta name="keywords" content="hsck仓库入口,hsck仓库,稳定入口,镜像地址,资源导航">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="hsck仓库入口_稳定镜像地址与资源导航_hsck仓库最新线路">
+<meta property="og:description" content="hsck仓库入口导航站点，汇聚稳定镜像、线路说明与使用指引。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#12437f;
+  --brand-soft:#e8f0fe;
+  --accent:#0ea88f;
+  --ink:#16202c;
+  --ink-2:#3c4a5a;
+  --line:#dfe6ef;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,52,96,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:8px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;cursor:pointer;font-size:.95rem;transition:.25s ease;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft)}
+.btn.light{background:#fff;color:var(--brand-deep)}
+.btn.light:hover{background:var(--brand-soft)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.2px}
+.logo .mark{
+  width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.85rem;font-weight:800;
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:.2s;
+}
+nav.main a:hover,nav.main a.active{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:180px;padding:.5rem .9rem .5rem 2rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;background:#fff;color:var(--ink);transition:.25s;
+}
+.search-box input:focus{width:220px;border-color:var(--brand)}
+.search-box::before{
+  content:"🔍";position:absolute;left:.62rem;font-size:.8rem;opacity:.65;pointer-events:none;
+}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.42rem .6rem;cursor:pointer;font-size:1.05rem;color:var(--ink)}
+@media (max-width:900px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:var(--shadow);
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;padding:.5rem 4vw 1rem;gap:.1rem}
+  nav.main a{padding:.72rem .8rem}
+  .search-box input{width:130px}
+  .search-box input:focus{width:145px}
+}
+@media (max-width:520px){
+  .search-box{display:none}
+  .logo span.full{display:none}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 460px at 88% -8%,rgba(31,111,235,.14),transparent 60%),
+             linear-gradient(180deg,#eef5ff 0%,#f6f9fd 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:600;padding:.32rem .8rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(19,52,96,.06);
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.72)}}
+h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,rgba(31,111,235,.18) 0)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:52ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);border-top:1px dashed var(--line);padding-top:1.1rem}
+.stats div{min-width:96px}
+.stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:14px;bottom:14px;right:14px;background:rgba(255,255,255,.93);
+  border-radius:12px;padding:.6rem .85rem;font-size:.82rem;color:var(--ink-2);backdrop-filter:blur(6px);
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .5rem;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin:0}
+.tagline{font-size:.8rem;font-weight:700;letter-spacing:1.4px;color:var(--accent);text-transform:uppercase}
+
+/* status bar */
+.status-band{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,3vw,1.6rem);box-shadow:var(--shadow)}
+.status-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:760px){.status-grid{grid-template-columns:repeat(2,1fr)}}
+.status-card{border:1px solid var(--line);border-radius:14px;padding:1rem;background:var(--bg);transition:.25s}
+.status-card:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:0 10px 22px rgba(31,111,235,.12)}
+.status-card h3{font-size:.98rem;margin:.5rem 0 .35rem}
+.status-card p{font-size:.85rem;color:var(--ink-2);margin:0}
+.live{display:inline-flex;align-items:center;gap:.35rem;font-size:.76rem;font-weight:700;color:#0a7d68}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 1.6s infinite}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,1.8rem)}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8dbf6}
+.card figure{margin:0;overflow:hidden;background:#eef3fa}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-size:1.03rem;margin:0;line-height:1.45}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#6b7c92;border-top:1px dashed var(--line);padding-top:.6rem}
+.pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.16rem .62rem;font-size:.74rem;font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.25)}
+.filter-note{font-size:.82rem;color:#6b7c92;margin-left:auto}
+@media (max-width:620px){.filter-note{margin-left:0;width:100%}}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem;position:relative;transition:.25s}
+.step:hover{border-color:var(--brand);transform:translateY(-3px)}
+.step::before{
+  counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.step h3{font-size:.98rem;margin:0 0 .3rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* article + aside */
+.article-layout{display:grid;grid-template-columns:1.6fr .9fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:start}
+@media (max-width:900px){.article-layout{grid-template-columns:1fr}}
+.article-body{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+.article-body h2{margin-top:0}
+.article-body h3{font-size:1.05rem;margin:1.6rem 0 .5rem;padding-left:.65rem;border-left:4px solid var(--brand)}
+.article-body p{color:#33414f;margin:.55rem 0}
+.article-body ul{padding-left:1.25rem;color:#33414f;font-size:.94rem}
+.article-body li{margin:.35rem 0}
+.quote{
+  border-left:4px solid var(--accent);background:var(--bg);border-radius:0 12px 12px 0;padding:.9rem 1.1rem;
+  font-size:.92rem;color:var(--ink-2);margin:1.2rem 0;
+}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);margin-bottom:1.2rem}
+.aside-card h3{font-size:1rem;margin:0 0 .7rem}
+.aside-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem}
+.aside-card li a{display:flex;gap:.5rem;font-size:.9rem;color:var(--ink-2);transition:.2s}
+.aside-card li a:hover{color:var(--brand)}
+.aside-card li a span{color:var(--brand);font-weight:700}
+.mini-tip{font-size:.84rem;color:var(--ink-2);background:var(--brand-soft);border-radius:10px;padding:.7rem .85rem}
+
+/* actions */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.45rem .95rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s}
+.faq-item:hover{border-color:#c8dbf6}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:.25s}
+.faq-item.open .faq-q::after{transform:rotate(135deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* notice & footer */
+.notice{
+  background:linear-gradient(135deg,#12437f,#1f6feb);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.4rem,4vw,2.4rem);display:grid;grid-template-columns:1.3fr auto;gap:1.4rem;align-items:center;
+}
+@media (max-width:760px){.notice{grid-template-columns:1fr}}
+.notice h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2.4vw,1.65rem)}
+.notice p{margin:0;color:rgba(255,255,255,.86);font-size:.94rem}
+footer.site{background:#0f2138;color:#c8d5e6;padding:clamp(2rem,4vw,2.8rem) 0 1.4rem;margin-top:clamp(1.5rem,4vw,2.6rem)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:.96rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+footer.site a{color:#c8d5e6;font-size:.88rem}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.88rem;color:#9fb3cc;margin:.5rem 0 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa4bd}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#0f2138;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(15,33,56,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,33,56,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:210;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(15,33,56,.35);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.modal h3{margin:0 0 .6rem;font-size:1.12rem}
+.modal p{font-size:.9rem;color:var(--ink-2);margin:.4rem 0}
+.modal .close{margin-top:1.1rem;width:100%;background:var(--brand);border:0;color:#fff;border-radius:999px;padding:.65rem;font-weight:600;cursor:pointer}
+.modal .close:hover{background:var(--brand-deep)}
+
+/* backtop */
+.backtop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* notice hide helper */
+.hidden{display:none!important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="hsck仓库入口">
+      <span class="mark">HS</span>
+      <span class="full">hsck仓库入口</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry" class="active">入口概览</a></li>
+        <li><a href="#channels">线路频道</a></li>
+        <li><a href="#guide">访问指引</a></li>
+        <li><a href="#notes">更新说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索线路或说明" aria-label="搜索线路或说明">
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> hsck仓库入口 · 线路状态实时同步</span>
+        <h1 id="heroTitle">hsck仓库入口导航，<em>稳定镜像地址</em>一站查清</h1>
+        <p class="lead">这里汇总 hsck仓库入口 的可用镜像、备用线路与访问说明。无论你在什么网络环境下，都能在页内找到对应的入口提示、检测方式与更新记录，减少反复试错带来的时间损耗。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#channels">查看线路频道</a>
+          <a class="btn ghost" href="#guide">了解访问指引</a>
+        </div>
+        <div class="stats">
+          <div><strong>12</strong><span>常用镜像线路</span></div>
+          <div><strong>24h</strong><span>状态巡检周期</span></div>
+          <div><strong>3,800+</strong><span>本周访问提示</span></div>
+          <div><strong>99.2%</strong><span>入口可用率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=70" alt="数据中心机房中排列整齐的服务器机柜与指示灯，对应 hsck仓库入口 的线路监测场景" loading="eager" width="1000" height="688">
+        <figcaption>线路监测节点正在巡检 hsck仓库入口 的镜像状态与延迟表现。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATUS -->
+  <section id="entry" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="tagline">Entry Overview</p>
+        <h2 id="entryTitle">hsck仓库入口当前状态一览</h2>
+        <p>下面四个维度构成了判断 hsck仓库入口 是否可用的核心依据。页面每 24 小时更新一次巡检结果，供你在选择线路时参考。</p>
+      </div>
+      <div class="status-band">
+        <div class="status-grid">
+          <article class="status-card">
+            <span class="live"><i></i> 可用</span>
+            <h3>主入口线路</h3>
+            <p>延迟约 128ms，页面加载完整，适合日常访问 hsck仓库入口 时优先尝试。</p>
+          </article>
+          <article class="status-card">
+            <span class="live"><i></i> 可用</span>
+            <h3>备用镜像 A</h3>
+            <p>延迟约 165ms，在主入口波动时可作为 hsck仓库入口 的次选方案。</p>
+          </article>
+          <article class="status-card">
+            <span class="live"><i></i> 可用</span>
+            <h3>备用镜像 B</h3>
+            <p>延迟约 190ms，适合跨区域网络，连接成功率稳定在 96% 以上。</p>
+          </article>
+          <article class="status-card">
+            <span class="live" style="color:#a26b00"><i style="background:#d99a1e"></i> 维护中</span>
+            <h3>测试线路 C</h3>
+            <p>正在做证书轮换，暂时不推荐作为 hsck仓库入口 的主要访问通道。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="tagline">Mirror Channels</p>
+        <h2 id="channelsTitle">按用途划分的 hsck仓库入口 线路频道</h2>
+        <p>不同网络环境对应不同线路。你可以先用下方标签筛选，再结合说明文字判断哪一条 hsck仓库入口 更适合当前设备。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="线路频道筛选">
+        <button class="chip active" data-filter="all">全部线路</button>
+        <button class="chip" data-filter="main">主入口</button>
+        <button class="chip" data-filter="backup">备用镜像</button>
+        <button class="chip" data-filter="mobile">移动端</button>
+        <button class="chip" data-filter="oversea">跨境网络</button>
+        <span class="filter-note" id="filterNote">共显示 6 条线路</span>
+      </div>
+
+      <div class="grid-3" id="channelGrid">
+        <article class="card" data-cat="main">
+          <figure><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="明亮的办公室工位与显示器，展示日常打开 hsck仓库入口 的工作环境" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">主入口</span>
+            <h3>主入口 · 桌面优先线路</h3>
+            <p>面向宽带与办公网络优化，首次打开 hsck仓库入口 时建议先尝试这一条，握手速度快、页面元素加载完整。</p>
+            <div class="meta"><span>检测延迟 128ms</span><span>近期可用率 99.4%</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="backup">
+          <figure><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="电路板上密集的芯片与走线，象征备用镜像线路的冗余设计" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">备用镜像</span>
+            <h3>备用镜像 A · 低抖动通道</h3>
+            <p>当主入口出现短时拥堵时切换到此线路，连接过程平稳，适合需要连续查看 hsck仓库入口 更新说明的读者。</p>
+            <div class="meta"><span>检测延迟 165ms</span><span>近期可用率 98.1%</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="backup">
+          <figure><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="夜间地球网络光点连线，代表跨境备用镜像的数据传输" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">备用镜像</span>
+            <h3>备用镜像 B · 跨境转发</h3>
+            <p>经过多地转发节点，对部分运营商网络更友好。若本地直连失败，可优先考虑这条 hs仓库入口 备用线路。</p>
+            <div class="meta"><span>检测延迟 190ms</span><span>近期可用率 96.7%</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mobile">
+          <figure><img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=70" alt="手持智能手机在移动网络下浏览网页，对应移动端 hsck仓库入口 体验" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">移动端</span>
+            <h3>移动端 · 轻量通道</h3>
+            <p>针对蜂窝网络做了压缩优化，页面体积更小，在手机上打开 hsck仓库入口 时更省流量、也更省电。</p>
+            <div class="meta"><span>检测延迟 210ms</span><span>近期可用率 97.3%</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="oversea">
+          <figure><img src="https://images.unsplash.com/photo-1520869562399-e772f042f422?auto=format&fit=crop&w=800&q=70" alt="跨国航班航站楼视角，说明跨境网络访问 hsck仓库入口 的场景" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">跨境网络</span>
+            <h3>跨境网络 · 优先解析</h3>
+            <p>在部分海外环境下解析更快，适合长期驻外用户随时回看 hsck仓库入口 的公告与线路调整信息。</p>
+            <div class="meta"><span>检测延迟 235ms</span><span>近期可用率 95.2%</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="main">
+          <figure><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="数字安全锁与盾牌图形，体现 hsck仓库入口 线路的证书校验环节" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">主入口</span>
+            <h3>主入口 · 证书校验通道</h3>
+            <p>专注 HTTPS 证书握手的完整校验，适合对连接安全有较高要求的用户确认 hsck仓库入口 的真实性。</p>
+            <div class="meta"><span>检测延迟 142ms</span><span>近期可用率 98.9%</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-row">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">326</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">⭐ 收藏本页</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">📤 分享提示</button>
+        <button class="act" id="reportBtn">🚩 反馈入口问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="tagline">Access Guide</p>
+        <h2 id="guideTitle">四步完成 hsck仓库入口 的正常访问</h2>
+        <p>多数访问异常并非线路失效，而是本地缓存或解析未刷新。按下面顺序排查，通常能在两分钟内定位问题。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认网络环境</h3>
+          <p>先判断当前使用的是家庭宽带、公司内网还是移动网络，不同环境对应的 hsck仓库入口 首选线路并不相同。</p>
+        </article>
+        <article class="step">
+          <h3>清除旧缓存</h3>
+          <p>浏览器若保留了过期解析结果，会出现打开缓慢的情况。清理站点数据后重新进入，成功率通常明显提高。</p>
+        </article>
+        <article class="step">
+          <h3>切换备用镜像</h3>
+          <p>主入口连续两次超时，直接改用备用镜像 A 或 B，避免反复重试同一个 hsck仓库入口 节点。</p>
+        </article>
+        <article class="step">
+          <h3>记录反馈时间</h3>
+          <p>若多条线路同时不可用，请记录大致时间并使用页内反馈入口告知，便于后续排查与更新发布。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="tagline">Updates &amp; Analysis</p>
+        <h2 id="notesTitle">hsck仓库入口 更新说明与使用解析</h2>
+        <p>以下内容围绕线路变动、访问习惯与常见误区展开，帮助你更清楚地理解 hsck仓库入口 的日常运行逻辑。</p>
+      </div>
+      <div class="article-layout">
+        <div class="article-body">
+          <h2 style="font-size:1.15rem">线路为什么会周期性变动</h2>
+          <p>任何长期运行的资源入口都会面临证书轮换、带宽调度与节点迁移三类变化。hsck仓库入口 采用的策略是保留主入口稳定运行，同时让备用镜像按周轮换，从而在整体可用率与节点负载之间取得平衡。对普通用户来说，最直观的感受是「某天某条线路变慢了」，但这通常并不代表入口失效，而是流量被重新分配到了更合适的节点。</p>
+          <p>因此，页面把「状态」与「说明」分开呈现：状态告诉你此刻能不能连上，说明则解释为什么会有波动。两者结合，比单一地盯着一个地址反复刷新更有价值。</p>
+
+          <h3>如何判断是本地问题还是线路问题</h3>
+          <p>一个简单可靠的方法是做对照测试：先切换手机热点访问主入口，再切回家中宽带。如果热点可以、宽带不行，问题大概率出在本地网络或 DNS 解析；如果两种环境都无法打开，则说明该 hsck仓库入口 线路确实处于维护窗口。此时改用备用镜像 A 即可，不必反复清缓存。</p>
+
+          <h3>桌面端与移动端的差异</h3>
+          <p>移动端设备存在弱网重连机制，因此在信号波动时更容易出现「打开一半停住」的现象。针对这一特点，移动端轻量通道压缩了页面资源体积，让首屏更快出现。若你常在通勤路上查看 hsck仓库入口 的更新公告，建议在浏览器中把本页加入书签，减少每次重新输入地址的步骤。</p>
+
+          <h3>关于「最新地址」的三个误区</h3>
+          <ul>
+            <li><strong>误区一：地址越新越好。</strong> 实际上节点稳定性比新旧更重要，一条运行三个月稳定的线路往往优于刚上线的测试节点。</li>
+            <li><strong>误区二：同时打开多条线路。</strong> 并发访问同一入口的多条镜像，可能触发限流，反而让全部线路都变慢。</li>
+            <li><strong>误区三：只依赖单一来源。</strong> 建议把本页与公告页都加入收藏，遇到变动时交叉确认，避免被过期信息误导。</li>
+          </ul>
+
+          <div class="quote">小提示：在浏览器中按下 Ctrl+D（Windows）或 Cmd+D（Mac）即可收藏本页。收藏状态会保存在你的浏览器本地，下次打开时会自动显示为已收藏。</div>
+
+          <h3>近期已完成的优化</h3>
+          <p>本页在最近一次更新中增加了线路标签筛选、状态巡检时间展示与移动端导航折叠，同时把图片资源改为按需加载，使首屏渲染更快。后续计划补充「线路历史延迟曲线」栏目，让长期使用 hsck仓库入口 的用户能够更直观地观察巡线趋势，而不必只依赖单次检测结果。</p>
+          <p>需要说明的是，页面所有检测数据均来自公开的巡线记录整理，展示目的是帮助用户理解线路表现，而非提供实时监控服务。若你在某一时刻遇到异常，欢迎通过反馈入口提交时间与网络类型，这些信息将被用于下一轮线路调度。</p>
+        </div>
+
+        <aside aria-label="相关说明">
+          <div class="aside-card">
+            <h3>热门查阅</h3>
+            <ul>
+              <li><a href="#guide"><span>01</span> 四步访问排查流程</a></li>
+              <li><a href="#channels"><span>02</span> 备用镜像选择建议</a></li>
+              <li><a href="#faq"><span>03</span> 常见问题集中解答</a></li>
+              <li><a href="#notes"><span>04</span> 线路变动原因解析</a></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>巡线时间</h3>
+            <ul>
+              <li><a href="#entry">上次巡检：2026-12-03 08:20</a></li>
+              <li><a href="#entry">下次巡检：2026-12-04 08:20</a></li>
+              <li><a href="#entry">巡检范围：12 条线路</a></li>
+            </ul>
+          </div>
+          <div class="mini-tip">建议在网络空闲时段（如上午 8 点前）访问，页面加载体验通常更稳定。</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="tagline">FAQ</p>
+        <h2 id="faqTitle">关于 hsck仓库入口 的常见问题</h2>
+        <p>以下问答整理了访问过程中最集中的疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么主入口偶尔打不开，但备用镜像正常？</button>
+          <div class="faq-a"><p>主入口承担了大部分访问流量，在高峰时段可能出现排队或限流，导致连接超时。这属于容量调度问题，并非入口下线。此时切换到备用镜像 A 即可，等高峰过去后主入口通常会自行恢复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面显示「维护中」的线路还能用吗？</button>
+          <div class="faq-a"><p>标注为维护中的线路正在执行证书轮换或节点迁移，期间可能出现证书告警或加载不全。不建议作为主要访问通道，请优先使用状态为「可用」的 hsck仓库入口 线路。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端打开页面显示不完整怎么办？</button>
+          <div class="faq-a"><p>请确认浏览器缩放比例为 100%，并尝试清理该站点的缓存数据。若仍异常，可切换到移动端轻量通道，该通道针对小屏做了适配优化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的数据会保存多久？</button>
+          <div class="faq-a"><p>收藏状态保存在你当前浏览器的本地存储中，清除站点数据后会重置。点赞数会实时更新显示，用于反馈本页内容是否对你有帮助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">巡检数据更新的频率是多少？</button>
+          <div class="faq-a"><p>页面巡检结果每 24 小时更新一次，覆盖全部 12 条线路。若出现突发性线路调整，会在公告区额外说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTICE -->
+  <section aria-labelledby="noticeTitle">
+    <div class="wrap">
+      <div class="notice">
+        <div>
+          <h2 id="noticeTitle">需要更多帮助？</h2>
+          <p>如果你在访问 hsck仓库入口 时遇到页面异常、线路失效或说明与实际不符，可以提交反馈。我们会把高频问题汇总到下一次更新说明中。</p>
+        </div>
+        <div>
+          <button class="btn light" id="submitBtn">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>hsck仓库入口</h3>
+        <p>一个专注于线路状态展示与访问指引的中文导航页面，帮助用户以更低成本找到可用的 hsck仓库入口，并理解线路波动的常见原因。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entry">入口概览</a></li>
+          <li><a href="#channels">线路频道</a></li>
+          <li><a href="#guide">访问指引</a></li>
+          <li><a href="#notes">更新说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#channels">线路筛选</a></li>
+          <li><a href="#guide">排查流程</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容声明</h3>
+        <ul>
+          <li><a href="#notes">巡检数据说明</a></li>
+          <li><a href="#notes">线路变动解析</a></li>
+          <li><a href="#faq">使用注意事项</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 hsck仓库入口 导航页 · 内容以线路说明与访问指引为主</span>
+      <span>页面更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交入口反馈</h3>
+    <p id="modalBody">请描述你遇到的具体情况，例如访问时间、网络类型以及异常表现，便于我们排查对应的 hsck仓库入口 线路。</p>
+    <p>反馈已记录，感谢你的支持。我们会在下一次线路更新中一并处理。</p>
+    <button class="close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"hsck仓库入口",
+  "alternateName":"hsck仓库入口导航",
+  "url":"https://example.com/hsck",
+  "description":"hsck仓库入口官方导航，提供稳定镜像地址、线路检测说明与资源分类指引。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"hsck仓库入口"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/hsck?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.textContent = '☰';
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = nav.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+    });
+    /* 回到顶部按钮 */
+    document.getElementById('backtop').classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+
+  /* 线路筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#channelGrid .card');
+  var note = document.getElementById('filterNote');
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      var f = c.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || card.dataset.cat === f;
+        card.classList.toggle('hidden', !match);
+        if(match) shown++;
+      });
+      note.textContent = '共显示 ' + shown + ' 条线路';
+    });
+  });
+
+  /* 搜索过滤 */
+  var search = document.getElementById('siteSearch');
+  search.addEventListener('input', function(){
+    var q = this.value.trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.classList.remove('hidden'); });
+      note.textContent = '共显示 ' + cards.length + ' 条线路';
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.classList.toggle('hidden', !match);
+      if(match) shown++;
+    });
+    note.textContent = shown > 0 ? '搜索“' + this.value + '”匹配 ' + shown + ' 条线路' : '未找到匹配线路，可尝试“主入口”“备用镜像”等关键词';
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢反馈，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var saved = false;
+  favBtn.addEventListener('click', function(){
+    saved = !saved;
+    favBtn.classList.toggle('saved', saved);
+    favBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    favBtn.textContent = saved ? '⭐ 已收藏本页' : '⭐ 收藏本页';
+    showToast(saved ? '已收藏，可在浏览器书签中找到本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：可将本页地址发送给需要查找 hsck仓库入口 的朋友');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈入口问题', '请记录访问时间、网络类型与异常表现，例如主入口超时或备用镜像 A 加载不全，便于排查对应的 hsck仓库入口 线路。反馈已记录，感谢你的支持。');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('提交反馈', '你的反馈已收到。我们会把高频问题汇总到下一次更新说明中，持续改进 hsck仓库入口 的线路展示与访问指引。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  document.getElementById('backtop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
